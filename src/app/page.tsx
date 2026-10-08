@@ -113,37 +113,50 @@ export default function Home() {
 
       {/* App */}
       <section id="app" className="app-band" aria-labelledby="app-title">
-        <div className="app-band__ring" aria-hidden="true" />
-        <div className="container">
-          <div className="app-band__copy reveal">
-            <h2 id="app-title" className="h2">
-              Send and receive coins on the app
-            </h2>
-            <p className="lead">
-              With the mobile app you can send and receive coins from your friends, and swap coins at a very low cost.
-            </p>
-            <div className="app-band__actions">
-              <Link href="/get-started" className="btn btn--light">
-                Get the app
-              </Link>
-            </div>
-          </div>
-          <div className="app-band__phones">
-            <Image
-              src="/images/app-sent.png"
-              alt="Coinly app showing a successful transfer: your transaction has been sent"
-              width={1001}
-              height={923}
-              sizes="(max-width: 900px) 50vw, 640px"
-            />
-            <Image
-              src="/images/app-home.png"
-              alt="Coinly app home screen with a $419,990 balance and market list"
-              width={908}
-              height={923}
-              sizes="(max-width: 900px) 50vw, 600px"
-            />
-          </div>
+        <svg className="app-band__ring" viewBox="0 0 740 590" fill="none" aria-hidden="true">
+          <path
+            opacity="0.5"
+            d="M528 -466C423.572 -466 321.488 -435.033 234.659 -377.016C147.83 -318.999 80.1549 -236.536 40.1919 -140.057C0.228825 -43.5775 -10.2274 62.5856 10.1456 165.008C30.5186 267.43 80.8058 361.51 154.648 435.352C228.49 509.194 322.571 559.481 424.992 579.854C527.414 600.228 633.578 589.771 730.057 549.808C826.536 509.845 908.999 442.17 967.016 355.341C1025.03 268.512 1056 166.428 1056 61.9999C1056 -78.0344 1000.37 -212.333 901.352 -311.352C802.333 -410.372 668.034 -466 528 -466ZM702.231 216.511C542.889 396.286 335.712 472.79 239.41 387.496C143.107 302.201 194.585 87.2634 353.769 -92.5116C512.953 -272.287 720.526 -348.869 816.749 -263.496C912.972 -178.122 861.97 36.7364 702.627 216.511H702.231Z"
+            fill="url(#app-ring-fade)"
+          />
+          <defs>
+            <linearGradient id="app-ring-fade" x1="409.5" y1="-500" x2="1468" y2="281" gradientUnits="userSpaceOnUse">
+              <stop stopColor="#fff" />
+              <stop offset="1" stopColor="#fff" stopOpacity="0" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <div className="app-band__copy reveal">
+          <h2 id="app-title">Send and receive coins on the app</h2>
+          <p>With the mobile app you can now send and receive coins from your friends. Swap coins at a very low cost.</p>
+        </div>
+
+        <div className="app-band__phones">
+          <Image
+            className="app-band__sent"
+            src="/images/phone-sent.webp"
+            alt="Coinly app confirming a transfer: your transaction has been sent"
+            width={1334}
+            height={1230}
+            sizes="(max-width: 760px) 77vw, 44vw"
+          />
+          <Image
+            className="app-band__home"
+            src="/images/phone-home.webp"
+            alt="Coinly app home screen with a $419,990 balance and the market list"
+            width={1210}
+            height={1230}
+            sizes="(max-width: 760px) 70vw, 40vw"
+          />
+          <svg className="app-band__fade" viewBox="0 0 922 569" fill="none" aria-hidden="true">
+            <defs>
+              <filter id="app-fade-blur" x="0" y="0" width="922" height="569" filterUnits="userSpaceOnUse">
+                <feGaussianBlur stdDeviation="62" />
+              </filter>
+            </defs>
+            <ellipse cx="461" cy="284.5" rx="337" ry="160.5" fill="#0174E5" filter="url(#app-fade-blur)" />
+          </svg>
         </div>
       </section>
 

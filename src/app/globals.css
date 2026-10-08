@@ -656,73 +656,101 @@ textarea {
   color: var(--gray-600);
 }
 
-/* App section */
+/* App section — positions mirror Figma "Frame 89" (1512 × 1259) as percentages */
 .app-band {
+  --app-blue: #0174e5;
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  background: var(--bg-brand);
+  aspect-ratio: 1512 / 1259;
+  background: var(--app-blue);
   color: #fff;
-  padding-block: clamp(80px, 9vw, 140px) 0;
 }
 .app-band__ring {
   position: absolute;
   z-index: -1;
-  right: -14%;
-  top: -40%;
-  width: 70vw;
-  max-width: 1056px;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: clamp(60px, 9vw, 150px) solid rgba(255, 255, 255, 0.12);
-  transform: rotate(-30deg) scaleX(0.72);
+  left: 51.06%; /* x 772 */
+  top: 0;
+  width: 48.94%; /* 740 */
+  height: auto;
+  pointer-events: none;
 }
 .app-band__copy {
-  max-width: 764px;
+  position: absolute;
+  left: 4.89%; /* x 74 */
+  top: 11.12%; /* y 140 */
+  width: 50.53%; /* 764 */
+}
+.app-band__copy h2 {
+  text-wrap: wrap;
+  font-size: clamp(36px, 4.23vw, 64px);
+  line-height: 1;
+  letter-spacing: 0;
 }
 .app-band__copy p {
-  max-width: 380px;
-  margin-top: 16px;
-  color: rgba(255, 255, 255, 0.86);
+  max-width: 364px;
+  margin-top: clamp(8px, 0.53vw, 8px);
+  font-size: clamp(16px, 1.19vw, 18px);
+  font-weight: 500;
+  line-height: 1.09;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.92);
 }
-.app-band__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 28px;
-}
+/* Phones group: x 193 → 1217, y 454 → 1230 (incl. the blurred fade ellipse) */
 .app-band__phones {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  margin-top: clamp(24px, 4vw, 40px);
-}
-.app-band__phones img {
-  width: min(48%, 640px);
-  height: auto;
-}
-.app-band__phones img + img {
-  margin-left: -21%;
-  margin-bottom: -4%;
-}
-@media (max-width: 760px) {
-  .app-band__phones img {
-    width: 62%;
-  }
-}
-.app-band__phones::after {
-  content: "";
   position: absolute;
-  z-index: -1;
-  left: 50%;
-  bottom: -8%;
-  width: 46%;
-  aspect-ratio: 674 / 321;
-  translate: -50% 0;
-  border-radius: 50%;
-  background: rgba(0, 47, 96, 0.35);
-  filter: blur(40px);
+  left: 12.76%;
+  top: 36.06%;
+  width: 67.72%; /* 1024 */
+  aspect-ratio: 1024 / 776;
+}
+.app-band__phones > * {
+  position: absolute;
+  height: auto;
+  max-width: none;
+}
+.app-band__sent {
+  left: 0;
+  top: 0;
+  width: 65.14%; /* 667 */
+}
+.app-band__home {
+  left: 40.92%; /* x 612 */
+  top: 8.63%; /* y 521 */
+  width: 59.08%; /* 605 */
+}
+.app-band__fade {
+  /* Ellipse 6: 674 × 321, layer blur 124, same blue as the section */
+  left: 6.54%;
+  top: 42.65%;
+  width: 90.04%;
+  pointer-events: none;
+}
+
+@media (max-width: 760px) {
+  .app-band {
+    aspect-ratio: auto;
+    padding: 72px 0 0;
+  }
+  .app-band__ring {
+    left: 30%;
+    width: 90%;
+  }
+  .app-band__copy {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    padding-inline: var(--gutter);
+  }
+  .app-band__phones {
+    position: relative;
+    left: -6%;
+    top: auto;
+    width: 118%;
+    margin-top: 40px;
+    margin-bottom: -12%;
+  }
 }
 
 /* Safe section */
