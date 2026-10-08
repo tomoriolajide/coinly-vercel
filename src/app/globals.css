@@ -500,21 +500,16 @@ textarea {
 }
 .coin {
   position: absolute;
-  width: clamp(56px, 6.6vw, 100px);
+  left: 0;
+  top: 0;
+  width: clamp(64px, 6.8vw, 100px);
+  visibility: hidden; /* shown once JS places it on the orbit */
+  will-change: transform;
+}
+.coin img {
+  width: 100%;
   height: auto;
   filter: drop-shadow(0 18px 24px rgba(0, 31, 96, 0.35));
-  animation: float 6s var(--ease-in-out) infinite alternate;
-}
-.coin:nth-child(2n) {
-  animation-delay: -2s;
-}
-.coin:nth-child(3n) {
-  animation-delay: -4s;
-}
-@keyframes float {
-  to {
-    transform: translateY(-10px) rotate(4deg);
-  }
 }
 
 .phone {
@@ -550,9 +545,6 @@ textarea {
   }
   .orbit {
     top: 120px;
-  }
-  .coin--hide-sm {
-    display: none;
   }
 }
 

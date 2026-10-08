@@ -1,16 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CtaBanner } from "@/components/CtaBanner";
+import { HeroOrbit } from "@/components/HeroOrbit";
 import { FileCheckIcon, ShieldIcon, TrendUpIcon, ZapIcon } from "@/components/Icons";
-
-/* Coins sit on the orbit arc; positions are % of the hero stage (from the Figma hero). */
-const coins = [
-  { src: "/images/coins/eth.png", alt: "Ethereum", left: "6%", top: "64%", hideSm: true },
-  { src: "/images/coins/avax.png", alt: "Avalanche", left: "23%", top: "40%" },
-  { src: "/images/coins/matic.png", alt: "Polygon", left: "43%", top: "24%", hideSm: true },
-  { src: "/images/coins/usdc.png", alt: "USD Coin", left: "69%", top: "36%" },
-  { src: "/images/coins/btc.png", alt: "Bitcoin", left: "87%", top: "56%", hideSm: true },
-];
 
 const services = [
   {
@@ -58,19 +50,7 @@ export default function Home() {
 
         <div className="hero__stage" aria-hidden="true">
           <div className="hero__glow" />
-          <div className="orbit" />
-          {coins.map((c) => (
-            <Image
-              key={c.alt}
-              src={c.src}
-              alt=""
-              width={100}
-              height={100}
-              className={c.hideSm ? "coin coin--hide-sm" : "coin"}
-              style={{ left: c.left, top: c.top }}
-              priority
-            />
-          ))}
+          <HeroOrbit />
           <div className="phone">
             <div className="phone__inner">
               <div className="phone__screen">
