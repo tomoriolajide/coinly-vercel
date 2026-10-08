@@ -35,8 +35,7 @@ export default function FaqsPage() {
 
       <div style={{ marginTop: "clamp(64px, 8vw, 96px)" }}>
         <CtaBanner
-          headingLevel="h2"
-          titleClassName="cta__heading"
+          variant="faq"
           before={
             <div className="cta__faces" aria-hidden="true">
               <Image src="/images/avatars/a1.png" alt="" width={48} height={48} />
@@ -47,7 +46,7 @@ export default function FaqsPage() {
           title="Still have questions?"
           body="Can't find the answer you're looking for? Please chat to our friendly team."
           action={
-            <Link href="/contact" className="btn btn--light">
+            <Link href="/contact" className="cta__btn">
               Get in touch
             </Link>
           }

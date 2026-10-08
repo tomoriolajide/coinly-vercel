@@ -110,10 +110,10 @@ export default function AboutPage() {
       </section>
 
       <CtaBanner
-        title="We Are Hiring"
-        body="We're looking for people who want to make money move freely. Tell us what you'd build."
+        variant="about"
+        title="We are hiring"
         action={
-          <Link href="/contact" className="btn btn--light btn--lg">
+          <Link href="/contact" className="cta__btn">
             Join us
           </Link>
         }

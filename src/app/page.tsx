@@ -204,9 +204,10 @@ export default function Home() {
       </section>
 
       <CtaBanner
-        title="Set Your Money In Motion"
+        variant="landing"
+        title="Set your money in motion"
         action={
-          <Link href="/get-started" className="btn btn--light btn--lg">
+          <Link href="/get-started" className="cta__btn">
             Get Started
           </Link>
         }
