@@ -11,7 +11,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://coinly-vercel.vercel.app"),
+  metadataBase: new URL("https://coinlyhq.vercel.app"),
   title: {
     default: "Coinly — Send your coins without hassle",
     template: "%s · Coinly",

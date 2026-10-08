@@ -2,7 +2,7 @@
 
 The Coinly website, built from the **[Coinly Design System](https://www.figma.com/design/ef3jLJJPg2jSgQGOadhdb1/Coinly-design-system)** and the Web Design screens in the Coinly Figma file.
 
-- **Live:** https://coinly-vercel.vercel.app
+- **Live:** https://coinlyhq.vercel.app
 - **Design system (Figma):** https://www.figma.com/design/ef3jLJJPg2jSgQGOadhdb1/Coinly-design-system
 - **Source designs (Figma):** https://www.figma.com/design/EKHZssvyQ81HsCdN1elxC8/Coinly-Design
 
